@@ -1,0 +1,3 @@
+# Only release files belong here. Folders unpacked by hand (to try a build) are never uploaded.
+builds/*/
+*.old
