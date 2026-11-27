@@ -1,2 +1,2 @@
-version 0.5.3
-zip builds/Hexstrike-v0.5.3.zip
+version 0.6
+zip builds/Hexstrike-v0.6.zip
